@@ -5,21 +5,21 @@
 class Plat5 < Formula
   desc "Run Plat5 locally, and manage a deployment's config"
   homepage "https://plat5.com"
-  version "0.20.0"
+  version "0.21.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/plat5dev/cli/releases/download/v0.20.0/plat5_0.20.0_darwin_amd64.tar.gz"
-      sha256 "853d3587193da0fe40d1ad9df5661b79f9261702854dd7a2c4a3d49d7f58e1be"
+      url "https://github.com/plat5dev/cli/releases/download/v0.21.0/plat5_0.21.0_darwin_amd64.tar.gz"
+      sha256 "c76fdcd0848a65d3167278c24041770683d54e277c47a73933bf30fda8f5c869"
 
       define_method(:install) do
         bin.install "plat5"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/plat5dev/cli/releases/download/v0.20.0/plat5_0.20.0_darwin_arm64.tar.gz"
-      sha256 "47b4904a30fa72a8ceb89dc2bb371a3121473e2999855dd64b948665737d1223"
+      url "https://github.com/plat5dev/cli/releases/download/v0.21.0/plat5_0.21.0_darwin_arm64.tar.gz"
+      sha256 "64758474f91b303d48b67fcc80fb4f6a57d073919829d69b3fd71fab7f62d697"
 
       define_method(:install) do
         bin.install "plat5"
@@ -29,15 +29,15 @@ class Plat5 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/plat5dev/cli/releases/download/v0.20.0/plat5_0.20.0_linux_amd64.tar.gz"
-      sha256 "a75b0e39d50f0789b2d1e84ea03eea487f7c80554d4c9acb742b02e38a67d4fd"
+      url "https://github.com/plat5dev/cli/releases/download/v0.21.0/plat5_0.21.0_linux_amd64.tar.gz"
+      sha256 "1e9929bbc363012769a5db4b9b221b11343c99b58da4767144e063636036ee2f"
       define_method(:install) do
         bin.install "plat5"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/plat5dev/cli/releases/download/v0.20.0/plat5_0.20.0_linux_arm64.tar.gz"
-      sha256 "6d738b0114a96f4da47da85e466c47109dbb95fb6cd9efd7183f47141f92c8a2"
+      url "https://github.com/plat5dev/cli/releases/download/v0.21.0/plat5_0.21.0_linux_arm64.tar.gz"
+      sha256 "ee9b31f32649d08bd73a6086f58e8b2c5f04587f3501de1b87d9a0e5fd44a705"
       define_method(:install) do
         bin.install "plat5"
       end
